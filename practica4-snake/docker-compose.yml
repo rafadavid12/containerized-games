@@ -1,0 +1,13 @@
+services:
+  snake-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: snake_game_app
+    ports:
+      - "3050:3000"
+    volumes:
+      - ./data:/app/data
+      - ./server.js:/app/server.js
+      - ./src:/app/src
+    restart: unless-stopped

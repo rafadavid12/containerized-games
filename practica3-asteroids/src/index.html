@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Retro Asteroids - Neon Edition</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="game-container">
+    <div class="hud">
+      <div class="hud-item">Puntaje: <span id="score">0</span></div>
+      <div class="hud-item">Vidas: <span id="lives">3</span></div>
+      <div class="hud-item">Nivel: <span id="level">1</span></div>
+    </div>
+    
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+    <div class="controls-guide">
+      <span>Controles: <strong>W / ↑</strong> Propulsión | <strong>A / D / ← / →</strong> Girar | <strong>Espacio</strong> Disparar</span>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

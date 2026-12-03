@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyber-Pacman | Neon Edition</title>
+  <link rel="stylesheet" href="style.css?v=2">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;800;900&family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="arcade-cabinet">
+    <header class="marquee">
+      <h1 class="glitch-title">PAC-MAN<span>NEON ARCADE</span></h1>
+      <div class="stats-bar">
+        <div class="stat"><span class="label">PUNTAJE</span><span id="score" class="value">0</span></div>
+        <div class="stat"><span class="label">MODO PODER</span><span id="power-timer" class="value">OFF</span></div>
+        <div class="stat"><span class="label">VIDAS</span><span id="lives-display" class="value-icons">🟡🟡🟡</span></div>
+      </div>
+    </header>
+
+    <main class="canvas-wrapper">
+      <canvas id="gameCanvas" width="570" height="630"></canvas>
+      <div id="overlay" class="overlay">
+        <h2 id="overlay-title">LISTO PARA JUGAR</h2>
+        <p id="overlay-msg">Presiona <strong>ESPACIO</strong> o cualquier flecha para iniciar</p>
+      </div>
+    </main>
+
+    <footer class="controls-panel">
+      <span>Controles: <strong>W/A/S/D</strong> o <strong>Flechas</strong> | <strong>M</strong> Silenciar audio</span>
+    </footer>
+  </div>
+
+  <script src="game.js?v=2"></script>
+</body>
+</html>

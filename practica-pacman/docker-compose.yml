@@ -1,0 +1,11 @@
+services:
+  pacman-game:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pacman_neon_app
+    ports:
+      - "8090:80"
+    volumes:
+      - ./src:/usr/share/nginx/html
+    restart: unless-stopped

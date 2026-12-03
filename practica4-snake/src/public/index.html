@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Cloud Arena | Neon Multiplayer</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="main-container">
+    <header class="header">
+      <h1 class="title">SNAKE<span>CLOUD ARENA</span></h1>
+      <p class="subtitle">Multijugador en Tiempo Real | Kubernetes & Cloud Ready</p>
+    </header>
+
+    <div class="game-layout">
+      <!-- Panel Izquierdo: Marcador en vivo de la partida -->
+      <aside class="card live-board">
+        <h2>SALA EN VIVO</h2>
+        <div id="player-config">
+          <label for="player-name">Tu Apodo:</label>
+          <div class="input-group">
+            <input type="text" id="player-name" maxlength="12" placeholder="Jugador...">
+            <button id="btn-update-name">OK</button>
+          </div>
+        </div>
+        <div class="leaderboard-list" id="live-players"></div>
+      </aside>
+
+      <!-- Centro: Tablero del Juego -->
+      <main class="canvas-container">
+        <canvas id="gameCanvas" width="600" height="600"></canvas>
+        <div id="death-modal" class="modal hidden">
+          <h2>¡HAS CAÍDO!</h2>
+          <p id="final-score-text">Puntaje: 0</p>
+          <p class="saved-badge">✓ Guardado en Base de Datos</p>
+          <button id="btn-respawn">REAPARECER</button>
+        </div>
+      </main>
+
+      <!-- Panel Derecho: Top 10 Histórico Persistente -->
+      <aside class="card top10-board">
+        <div class="top10-header">
+          <h2>🏆 TOP 10 GLOBAL</h2>
+          <button id="btn-refresh-top" title="Actualizar">↻</button>
+        </div>
+        <ol id="top10-list" class="top10-list">
+          <li class="loading">Cargando records...</li>
+        </ol>
+      </aside>
+    </div>
+
+    <footer class="footer">
+      <span>Controles: <strong>W/A/S/D</strong> o <strong>Flechas</strong> para moverte. Come manzanas rojas y esquiva a los demás jugadores.</span>
+    </footer>
+  </div>
+
+  <script src="client.js"></script>
+</body>
+</html>
