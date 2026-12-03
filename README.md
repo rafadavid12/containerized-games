@@ -1,4 +1,3 @@
-README para containerized-games
 # Containerized Games
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker)
